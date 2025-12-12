@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 # --- KONFIGURATION ---
 
 # 🔑 Dein Bot-Token von @BotFather:
-BOT_TOKEN = "8220908473:AAGyECH2eHBGtkdPKS255AOO6BEODdBXu1A"
+BOT_TOKEN = "8220908473:AAEhlFNu9k_ELeHulEa1v_rSGLuqR67PU84"
 
 # Deine Supergroup mit Topics (Main Chat + Topics)
 MAIN_CHAT_ID = -1003471273602      # Hauptchat (ohne Topic)
@@ -401,3 +401,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
