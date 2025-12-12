@@ -377,7 +377,7 @@ async def handle_callbacks(update: Update, context: ContextTypes.DEFAULT_TYPE):
 # --- main() ---
 
 def main():
-    app = Application.builder().token(BOT_TOKEN).build()
+    app = Application.builder().token("8220908473:AAEhlFNu9k_ELeHulEa1v_rSGLuqR67PU84").build()
 
     # Commands
     app.add_handler(CommandHandler("start", start))
@@ -401,4 +401,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
